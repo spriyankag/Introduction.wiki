@@ -1,4 +1,16 @@
+Member 1
+Name: Sai Priyanka Gurajada
+Class ID: 8
+Project ID:1-2
+
+Member 2
+Name: Hemasree Koganti
+Class ID: 11
+Project ID:1-2
+Wiki Link: 
+
 ![](https://github.com/spriyankag/demo/blob/master/documentation/AngularJS%20for%20Brackets%20and%20AngularJS%20Codehints.JPG)
+AngularJS for Brackets and AngularJS Codehints
 
 ![](https://github.com/spriyankag/demo/blob/master/documentation/Android%20Stdio.JPG)
 
